@@ -8,6 +8,12 @@
       "dark": "oscuro",
       "system": "sistema"
     },
+    "shots": {
+      "enlarge": "ver más grande",
+      "close": "cerrar",
+      "previous": "anterior",
+      "next": "siguiente"
+    },
     "splitButton": { "more": "más opciones" },
     "header": { "open": "abrir menú", "close": "cerrar menú" },
     "dialog": {
@@ -383,7 +389,7 @@
     "publish": "publicar"
   },
   "marketing": {
-    "contents": "hero · mosaico de producto · bloque de código",
+    "contents": "hero · característica · pila de capturas · mosaico de producto · bloque de código",
     "hero": "hero",
     "heroLabel": "antetítulo, titular, subtítulo, acciones",
     "heroNote": "los titulares tienen como mucho 8 palabras, una idea, y terminan en punto. envuelve una frase en <em> para teñirla con el acento. las partes entran escalonadas 60ms.",
@@ -392,6 +398,35 @@
     "heroSubtitle": "una comunidad de creativos técnicos que hacen software libre con un mismo lenguaje de diseño.",
     "explore": "explorar",
     "contribute": "contribuir",
+    "feature": "característica y pila de capturas",
+    "featureLabel": "texto junto a una pila de dos",
+    "featureNote": "un encabezado, una o dos frases y una lista corta junto a sus capturas. haz clic en una imagen para verla a pantalla completa y recorre la pila con las flechas. cada captura tiene un archivo claro y uno oscuro y sigue el tema.",
+    "featureThreeLabel": "tres imágenes, a la izquierda",
+    "featureThreeNote": "una pila acomoda cualquier cantidad: cada imagen baja y se mueve a la izquierda, sobre la esquina de la anterior. alterna el lado de una fila a otra para que la página no se lea como una columna.",
+    "featureOneLabel": "una imagen",
+    "featureOneNote": "una sola captura ocupa todo el lado y también se abre a pantalla completa.",
+    "heroMediaLabel": "una pila como medio de un hero",
+    "heroMediaNote": "una pila de capturas es un medio como cualquier otro, así que cabe en el espacio de medios de un hero.",
+    "featureTitle": "de la tableta a la cocina, en vivo",
+    "featureSubtitle": "las órdenes llegan a la pantalla de cocina en cuanto se envían.",
+    "featurePoints": [
+      "cada ticket muestra qué quitar, agregar o servir aparte.",
+      "un cronómetro en cada ticket."
+    ],
+    "shots": {
+      "kitchen": {
+        "title": "cocina",
+        "alt": "una pantalla de cocina con seis órdenes abiertas."
+      },
+      "orders": {
+        "title": "órdenes",
+        "alt": "una pantalla de órdenes con tres productos en la cuenta."
+      },
+      "sales": {
+        "title": "ventas",
+        "alt": "un mes de ventas con una gráfica de órdenes por día."
+      }
+    },
     "tile": "mosaico de producto",
     "tileLabel": "dónde aparece el color en los sitios de BG",
     "tileNote": "cada mosaico lleva el color de su producto, y todo lo que hay dentro usa ese color. sin imagen, el mosaico muestra las iniciales del producto.",

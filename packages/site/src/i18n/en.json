@@ -8,6 +8,12 @@
       "dark": "dark",
       "system": "system"
     },
+    "shots": {
+      "enlarge": "view larger",
+      "close": "close",
+      "previous": "previous",
+      "next": "next"
+    },
     "splitButton": { "more": "more options" },
     "header": { "open": "open menu", "close": "close menu" },
     "dialog": {
@@ -383,7 +389,7 @@
     "publish": "publish"
   },
   "marketing": {
-    "contents": "hero · product tile · code block",
+    "contents": "hero · feature · shot stack · product tile · code block",
     "hero": "hero",
     "heroLabel": "eyebrow, display headline, subtitle, actions",
     "heroNote": "headlines are at most 8 words, one idea, and end with a period. wrap a phrase in <em> to tint it with the accent. the parts stagger in by 60ms.",
@@ -392,6 +398,35 @@
     "heroSubtitle": "a community of technical creatives building free software that shares one design language.",
     "explore": "explore",
     "contribute": "contribute",
+    "feature": "feature and shot stack",
+    "featureLabel": "words beside a stack of two",
+    "featureNote": "a heading, one or two sentences and a short list beside its screenshots. click a picture to see it full screen, then step through the stack with the arrows. each shot has a light and a dark file and follows the theme.",
+    "featureThreeLabel": "three pictures, on the left",
+    "featureThreeNote": "a stack lays out any number: each picture steps down and to the left, over the corner of the one before. swap sides from row to row so a page of them does not read as a column.",
+    "featureOneLabel": "one picture",
+    "featureOneNote": "a single shot fills the media side and still opens full screen.",
+    "heroMediaLabel": "a stack as a hero's media",
+    "heroMediaNote": "a shot stack is media like any other, so it fits a hero's media slot.",
+    "featureTitle": "from the tablet to the kitchen, live",
+    "featureSubtitle": "orders reach the kitchen screen the moment they are sent.",
+    "featurePoints": [
+      "every ticket shows what to leave out, add or put on the side.",
+      "a timer on every ticket."
+    ],
+    "shots": {
+      "kitchen": {
+        "title": "kitchen",
+        "alt": "a kitchen screen with six open orders."
+      },
+      "orders": {
+        "title": "orders",
+        "alt": "an order screen with three items in the cart."
+      },
+      "sales": {
+        "title": "sales",
+        "alt": "a month of sales with a chart of orders by day."
+      }
+    },
     "tile": "product tile",
     "tileLabel": "where colour shows up on BG sites",
     "tileNote": "each tile carries its product's colour, and everything inside it uses that colour. with no image, the tile shows the product's initials.",

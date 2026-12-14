@@ -24,7 +24,7 @@ Import from subpaths only; there is no root export.
 | `/ui`         | Card, Badge, Tag, Tooltip, AvatarGroup, CodeBlock, CopyableText, Stat, Table, EmptyState |
 | `/overlay`    | Dialog, Toast, ToastStack, DialogProvider / useDialog, ToastProvider / useToast          |
 | `/navigation` | SiteHeader, Tabs, Carousel, SidebarNav, CommandPalette, LocaleToggleButton               |
-| `/marketing`  | Hero, ProductTile                                                                        |
+| `/marketing`  | Hero, Feature, ShotStack, ProductTile                                                    |
 | `/theme`      | ProductScope, ThemeToggleButton, ScriptPreloadTheme                                      |
 | `/icons`      | the icon set                                                                             |
 | `/bg`         | BGLanding (a Hero over a full-bleed background), BGFooter                                |
@@ -33,6 +33,14 @@ Import from subpaths only; there is no root export.
 `Table` is a styled `<table>`: write `thead` and `tbody` yourself, so any cell can
 hold a button or a link. Mark cells with `data-num` to right-align numbers in even
 digits, or `data-action` to shrink a cell to the control inside it.
+
+`Feature` is one point about a product: a heading, a sentence and a short list beside
+its `media`, on the side `mediaSide` names. `ShotStack` is the usual media: screenshots
+layered into one picture, each opening full screen, where a stack of several is stepped
+through with a `Carousel` or the arrow keys. A stack lays out any number of `shots`, so a
+third picture is a third entry. Give a shot `src={{ light, dark }}` and it follows the
+theme; give each a short `title` when there is more than one. `imageAs` takes an image
+component such as `next/image`, the way `Carousel` takes `linkAs`.
 
 On a page that opens with a `BGLanding`, give `SiteHeader` `overLanding`: the bar
 stays hidden over the landing, then slides in once it has scrolled away. Pass the

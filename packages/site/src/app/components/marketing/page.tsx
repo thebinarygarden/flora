@@ -1,4 +1,9 @@
-import { Hero, ProductTile } from '@binarygarden/flora/marketing';
+import {
+  Feature,
+  Hero,
+  ProductTile,
+  ShotStack,
+} from '@binarygarden/flora/marketing';
 import { CodeBlock } from '@binarygarden/flora/ui';
 import { Button } from '@binarygarden/flora/form';
 import { IconArrow } from '@binarygarden/flora/icons';
@@ -13,6 +18,13 @@ const PRODUCTS = [
   { name: 'loam', hue: 150 },
 ] as const;
 
+// screenshots in public/shots, a light and a dark file each
+const SHOTS = {
+  kitchen: { file: 'kitchen', width: 2360, height: 1420 },
+  orders: { file: 'order-cart', width: 2360, height: 1640 },
+  sales: { file: 'sales', width: 2560, height: 2140 },
+} as const;
+
 const SAMPLE = `export function Button({ variant = 'primary' }) {
   // every colour comes from a token
   return <button className="fl-btn" data-variant={variant} />;
@@ -21,6 +33,18 @@ const SAMPLE = `export function Button({ variant = 'primary' }) {
 export default async function MarketingPage() {
   const { t } = await getI18n();
   const m = t.marketing;
+  const shots = (...names: (keyof typeof SHOTS)[]) =>
+    names.map((name) => {
+      const { file, ...size } = SHOTS[name];
+      return {
+        ...m.shots[name],
+        ...size,
+        src: {
+          light: `/shots/${file}-light.png`,
+          dark: `/shots/${file}-dark.png`,
+        },
+      };
+    });
   return (
     <div className="page">
       <PageHead
@@ -52,6 +76,58 @@ export default async function MarketingPage() {
                   {m.contribute}
                 </Button>
               </>
+            }
+          />
+        </Specimen>
+      </Section>
+
+      <Section title={m.feature}>
+        <Specimen label={m.featureLabel} note={m.featureNote} block>
+          <Feature
+            title={m.featureTitle}
+            subtitle={m.featureSubtitle}
+            points={m.featurePoints}
+            media={
+              <ShotStack
+                shots={shots('kitchen', 'orders')}
+                labels={t.flora.shots}
+              />
+            }
+          />
+        </Specimen>
+        <Specimen label={m.featureThreeLabel} note={m.featureThreeNote} block>
+          <Feature
+            title={m.featureTitle}
+            subtitle={m.featureSubtitle}
+            mediaSide="left"
+            media={
+              <ShotStack
+                shots={shots('sales', 'kitchen', 'orders')}
+                labels={t.flora.shots}
+              />
+            }
+          />
+        </Specimen>
+        <Specimen label={m.featureOneLabel} note={m.featureOneNote} block>
+          <Feature
+            title={m.featureTitle}
+            subtitle={m.featureSubtitle}
+            media={
+              <ShotStack shots={shots('kitchen')} labels={t.flora.shots} />
+            }
+          />
+        </Specimen>
+        <Specimen label={m.heroMediaLabel} note={m.heroMediaNote} block>
+          <Hero
+            align="center"
+            eyebrow="torta"
+            title={m.featureTitle}
+            subtitle={m.featureSubtitle}
+            media={
+              <ShotStack
+                shots={shots('kitchen', 'orders')}
+                labels={t.flora.shots}
+              />
             }
           />
         </Specimen>

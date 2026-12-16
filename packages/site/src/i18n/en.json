@@ -165,7 +165,7 @@
     }
   },
   "core": {
-    "contents": "button · icon button · split button · badge · tag · card · stat · table · empty state · tooltip · avatar group",
+    "contents": "button · icon button · split button · badge · tag · card · stat · table · empty state · tooltip · avatar group · note · timeline",
     "button": "button",
     "variants": "variants",
     "buttonNote": "one primary per view, secondary for the rest, ghost inside dense ui, danger only for destructive confirms.",
@@ -252,7 +252,20 @@
     "emptyState": "empty state",
     "emptyLabel": "nothing yet",
     "emptyNote": "one short, muted line, centered in generous space.",
-    "emptyText": "no orders yet."
+    "emptyText": "no orders yet.",
+    "note": "note",
+    "noteLabel": "an aside",
+    "noteNote": "a comment on the content beside it, set against a side rule. quiet; never for something the reader must act on.",
+    "noteTag": "note",
+    "noteText": "the same approval appears under health.",
+    "timeline": "timeline",
+    "timelineLabel": "dated entries",
+    "timelineNote": "the history of one thing, a day at a time, in the order you give them.",
+    "timelineItems": [
+      ["dec 16", "approved by the regulator."],
+      ["dec 15", "review extended by a day."],
+      ["dec 14", "application submitted."]
+    ]
   },
   "forms": {
     "contents": "input · select · checkbox · radio · switch",
@@ -498,6 +511,7 @@
       "Lock": "Security/locked state",
       "Menu": "Navigation menu",
       "Minus": "Remove/minus sign",
+      "News": "News, newspaper",
       "Night": "Dark mode indicator",
       "PaintBrush": "Paint/drawing tool",
       "Plus": "Add/plus sign",

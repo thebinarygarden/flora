@@ -20,6 +20,7 @@ export { IconLock } from './icon-lock';
 export { IconUnlock } from './icon-unlock';
 export { IconMenu } from './icon-menu';
 export { IconMinus } from './icon-minus';
+export { IconNews } from './icon-news';
 export { IconNight } from './icon-night';
 export { IconPaintBrush } from './icon-paint-brush';
 export { IconPlus } from './icon-plus';

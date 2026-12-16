@@ -165,7 +165,7 @@
     }
   },
   "core": {
-    "contents": "botón · botón de icono · botón dividido · insignia · etiqueta · tarjeta · cifra · tabla · estado vacío · tooltip · grupo de avatares",
+    "contents": "botón · botón de icono · botón dividido · insignia · etiqueta · tarjeta · cifra · tabla · estado vacío · tooltip · grupo de avatares · nota · cronología",
     "button": "botón",
     "variants": "variantes",
     "buttonNote": "un principal por vista, secundario para el resto, ghost dentro de interfaces densas, danger solo para confirmar algo destructivo.",
@@ -252,7 +252,20 @@
     "emptyState": "estado vacío",
     "emptyLabel": "nada todavía",
     "emptyNote": "una línea corta y tenue, centrada con espacio de sobra.",
-    "emptyText": "todavía no hay pedidos."
+    "emptyText": "todavía no hay pedidos.",
+    "note": "nota",
+    "noteLabel": "un aparte",
+    "noteNote": "un comentario sobre el contenido que tiene al lado, junto a una línea lateral. discreto; nunca para algo que requiera una acción.",
+    "noteTag": "nota",
+    "noteText": "la misma aprobación aparece en salud.",
+    "timeline": "cronología",
+    "timelineLabel": "entradas con fecha",
+    "timelineNote": "la historia de una cosa, día a día, en el orden que le des.",
+    "timelineItems": [
+      ["16 dic", "aprobado por el regulador."],
+      ["15 dic", "revisión ampliada un día."],
+      ["14 dic", "solicitud presentada."]
+    ]
   },
   "forms": {
     "contents": "campo · selector · casilla · opción · interruptor",
@@ -498,6 +511,7 @@
       "Lock": "bloqueado",
       "Menu": "menú de navegación",
       "Minus": "quitar, menos",
+      "News": "noticias, periódico",
       "Night": "modo oscuro",
       "PaintBrush": "pincel o dibujo",
       "Plus": "añadir, más",

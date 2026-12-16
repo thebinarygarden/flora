@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 550 550">
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+        stroke: currentColor;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: var(--stroke-width, 35px);
+      }
+
+      .st2 {
+        stroke-width: calc(var(--stroke-width, 35px) * 0.63);
+      }
+    </style>
+  </defs>
+  <path class="st0" d="M118,440 H442 C459,440 472,427 472,410 V140 C472,123 459,110 442,110 H186 C169,110 156,123 156,140 V402 C156,423 139,440 118,440 C97,440 80,423 80,402 V236 H156"/>
+  <path class="st0" d="M226,196 H402"/>
+  <path class="st0 st2" d="M226,278 H402"/>
+  <path class="st0 st2" d="M226,350 H336"/>
+</svg>

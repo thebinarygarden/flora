@@ -81,6 +81,23 @@ export default async function NavigationPage() {
             ]}
           />
         </Specimen>
+        <Specimen label={n.links} note={n.linksNote} block>
+          <Tabs
+            value="navigation"
+            items={[
+              {
+                value: 'core',
+                label: t.gallery.groups.core,
+                href: '/components/core',
+              },
+              {
+                value: 'navigation',
+                label: t.gallery.groups.navigation,
+                href: '/components/navigation',
+              },
+            ]}
+          />
+        </Specimen>
         <Specimen label={n.pill} note={n.pillNote}>
           <Tabs
             variant="pill"

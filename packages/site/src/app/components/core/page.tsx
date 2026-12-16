@@ -8,6 +8,8 @@ import {
   Stat,
   Table,
   EmptyState,
+  Note,
+  Timeline,
 } from '@binarygarden/flora/ui';
 import {
   IconSearch,
@@ -227,6 +229,23 @@ export default async function CorePage() {
           <Card padding="none">
             <EmptyState>{c.emptyText}</EmptyState>
           </Card>
+        </Specimen>
+      </Section>
+
+      <Section title={c.note}>
+        <Specimen label={c.noteLabel} note={c.noteNote} block>
+          <Note label={c.noteTag}>{c.noteText}</Note>
+        </Specimen>
+      </Section>
+
+      <Section title={c.timeline}>
+        <Specimen label={c.timelineLabel} note={c.timelineNote} block>
+          <Timeline
+            items={c.timelineItems.map(([label, content]) => ({
+              label,
+              content,
+            }))}
+          />
         </Specimen>
       </Section>
 

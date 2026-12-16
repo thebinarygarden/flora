@@ -34,6 +34,7 @@ import {
   IconLinux,
   IconTorta,
   IconFlora,
+  IconNews,
   IconFilter,
   type StrokeWidth,
 } from '@binarygarden/flora/icons';
@@ -64,6 +65,7 @@ const icons = [
   { name: 'Lock', component: IconLock },
   { name: 'Menu', component: IconMenu },
   { name: 'Minus', component: IconMinus },
+  { name: 'News', component: IconNews },
   { name: 'Night', component: IconNight },
   { name: 'PaintBrush', component: IconPaintBrush },
   { name: 'Plus', component: IconPlus },

@@ -318,8 +318,6 @@
     "issuesPanel": "12 open issues.",
     "prs": "pull requests",
     "prsPanel": "3 open prs.",
-    "links": "links — between pages",
-    "linksNote": "give each item an href and the tabs become links; value marks the current page.",
     "pill": "pill — a view switch",
     "pillNote": "segmented, on a sunken track, with the active thumb raised on a shadow.",
     "views": { "grid": "grid", "list": "list", "table": "table" },

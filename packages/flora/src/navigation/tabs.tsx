@@ -7,8 +7,6 @@ export interface TabItem {
   label: string;
   count?: number;
   content?: React.ReactNode;
-  /** Makes the tab a link. Give every item one, and mark the page with `value`. */
-  href?: string;
 }
 
 export interface TabsProps {
@@ -29,14 +27,6 @@ export interface TabsProps {
  * <Tabs items={[{ value: 'readme', label: 'readme' },
  *               { value: 'issues', label: 'issues', count: 12 }]} />
  * ```
- *
- * When the items carry an `href` the tabs are links between pages, and `value`
- * names the current one:
- *
- * ```tsx
- * <Tabs value="news" items={[{ value: 'general', label: 'general', href: '/account' },
- *                             { value: 'news', label: 'news', href: '/account/news' }]} />
- * ```
  */
 export function Tabs({
   items = [],
@@ -53,26 +43,6 @@ export function Tabs({
     onChange?.(v);
   };
   const active = items.find((i) => i.value === cur);
-
-  if (items.some((it) => it.href !== undefined)) {
-    return (
-      <nav className={('fl-tabs ' + className).trim()} data-variant={variant}>
-        {items.map((it) => (
-          <a
-            key={it.value}
-            href={it.href}
-            className="fl-tab"
-            aria-current={cur === it.value ? 'page' : undefined}
-          >
-            {it.label}
-            {it.count !== undefined && (
-              <span className="fl-count">{it.count}</span>
-            )}
-          </a>
-        ))}
-      </nav>
-    );
-  }
 
   return (
     <div className={className}>

@@ -318,8 +318,6 @@
     "issuesPanel": "12 issues abiertos.",
     "prs": "pull requests",
     "prsPanel": "3 prs abiertos.",
-    "links": "enlaces — entre páginas",
-    "linksNote": "dale un href a cada elemento y las pestañas pasan a ser enlaces; value marca la página actual.",
     "pill": "píldora — cambio de vista",
     "pillNote": "segmentada, sobre una pista hundida, con el selector activo elevado sobre una sombra.",
     "views": { "grid": "cuadrícula", "list": "lista", "table": "tabla" },

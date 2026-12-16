@@ -1217,14 +1217,10 @@
       color var(--dur-1) var(--ease-out),
       background var(--dur-1) var(--ease-out);
   }
-  a.fl-tab {
-    text-decoration: none;
-  }
   .fl-tab:hover {
     color: var(--text-body);
   }
-  .fl-tab[aria-selected='true'],
-  .fl-tab[aria-current='page'] {
+  .fl-tab[aria-selected='true'] {
     color: var(--text-body);
   }
   .fl-tab:focus-visible {
@@ -1242,15 +1238,13 @@
     transform: scaleX(0);
     transition: transform var(--dur-2) var(--ease-out);
   }
-  .fl-tabs[data-variant='line'] .fl-tab[aria-selected='true']::after,
-  .fl-tabs[data-variant='line'] .fl-tab[aria-current='page']::after {
+  .fl-tabs[data-variant='line'] .fl-tab[aria-selected='true']::after {
     transform: scaleX(1);
   }
   .fl-tabs[data-variant='pill'] .fl-tab {
     padding: 6px 12px;
   }
-  .fl-tabs[data-variant='pill'] .fl-tab[aria-selected='true'],
-  .fl-tabs[data-variant='pill'] .fl-tab[aria-current='page'] {
+  .fl-tabs[data-variant='pill'] .fl-tab[aria-selected='true'] {
     background: var(--surface-raised);
     box-shadow: var(--shadow-sm);
   }

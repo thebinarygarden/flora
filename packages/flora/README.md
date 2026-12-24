@@ -49,8 +49,8 @@ header's `actions`: they sit top right in the hero, scroll away with it, and com
 back in the bar, so the hero keeps only its calls to action. Render the header
 from the page (or segment layout) that knows whether it opens on a landing.
 
-Live demos: [bgflora.app/components](https://bgflora.app/components) and
-[bgflora.app/icons](https://bgflora.app/icons).
+Live demos: [flora.binarygarden.com/components](https://flora.binarygarden.com/components) and
+[flora.binarygarden.com/icons](https://flora.binarygarden.com/icons).
 
 ### Why subpaths
 

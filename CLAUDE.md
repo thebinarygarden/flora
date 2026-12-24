@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 Flora is Binary Garden's React component library (`@binarygarden/flora`, `packages/flora`)
-plus its demo site (`packages/site`, bgflora.app), in one pnpm workspace.
+plus its demo site (`packages/site`, flora.binarygarden.com), in one pnpm workspace.
 
 **Flora is the reference implementation of the Binary Garden design language. Read
 `docs/DESIGN.md` before changing anything visual.** Its one rule: the trunk is black and

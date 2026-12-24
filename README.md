@@ -5,12 +5,13 @@ implementation of the Binary Garden design language.
 
 - **[DESIGN.md](docs/DESIGN.md)** — the design language: color, UI copy, type, spacing, motion
 - **[Package README](packages/flora/README.md)** — components, installation, usage
-- **[bgflora.app](https://bgflora.app)** — live specimens of every token and component
+- **[flora.binarygarden.com](https://flora.binarygarden.com)** — live specimens of every token
+  and component
 
 ## Repository
 
 - `packages/flora` — the library, published to npm as `@binarygarden/flora`
-- `packages/site` — the demo site at bgflora.app, built against the local library
+- `packages/site` — the demo site at flora.binarygarden.com, built against the local library
 
 ## Development
 

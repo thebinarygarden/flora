@@ -12,8 +12,8 @@ flora too.
 Every product shares the same components, type, spacing and motion. The only
 thing that changes is a single hue.
 
-Live specimens of everything below: [bgflora.app](https://bgflora.app)
-and [`/components`](https://bgflora.app/components) on the flora site.
+Live specimens of everything below: [flora.binarygarden.com](https://flora.binarygarden.com)
+and [`/components`](https://flora.binarygarden.com/components) on the flora site.
 
 ---
 
@@ -239,7 +239,7 @@ use a 3px soft-accent halo instead.
 
 Imported from subpaths, always. The full list lives in the
 [package README](../packages/flora/README.md); live specimens at
-[bgflora.app/components](https://bgflora.app/components).
+[flora.binarygarden.com/components](https://flora.binarygarden.com/components).
 
 ### How components are styled
 
